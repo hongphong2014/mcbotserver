@@ -1,0 +1,18 @@
+"bot-account": {
+  "username": "ChoPhong11"
+}
+
+"server": {
+  "ip": "PHONGSMP.aternos.me",
+  "port": 35435
+}
+
+"utils": {
+  "auto-auth": {
+    "enabled": true,
+    "password": "1234567"
+  }
+}
+"chat": {
+  "tpWhitelist": ["Chophong11"]
+}
